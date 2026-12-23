@@ -50,10 +50,13 @@ export default function Home() {
         <div className="space-y-4 text-muted-foreground leading-relaxed">
           <p>
             Malik Haziq, a{" "}
-            <strong className="text-foreground">full stack engineer</strong>{" "}
+            <strong className="text-foreground">
+              AI native full stack engineer
+            </strong>{" "}
             with a strong focus on{" "}
             <strong className="text-foreground">frontend</strong> and{" "}
-            <strong className="text-foreground">3 years</strong> of experience.
+            <strong className="text-foreground">over 3 years</strong> of
+            experience.
           </p>
           <p>
             Over the years, I&apos;ve worked on multiple products including{" "}
@@ -62,7 +65,7 @@ export default function Home() {
             </strong>{" "}
             and data-heavy dashboards. I enjoy building in{" "}
             <strong className="text-foreground">
-              React, Next.js and TypeScript
+              React, Next.js, TypeScript and Node.js
             </strong>
             , and I use AI to move faster while staying responsible for what
             ships.
