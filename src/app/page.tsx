@@ -48,17 +48,32 @@ export default function Home() {
         </div>
 
         <div className="space-y-4 text-muted-foreground leading-relaxed">
-          <p>Malik Haziq, a <strong className="text-foreground">frontend engineer</strong> with <strong className="text-foreground">3 years</strong> of experience.</p>
           <p>
-            Over the years, I&apos;ve worked on multiple products including <strong className="text-foreground">AI-powered web applications</strong>. I enjoy building in <strong className="text-foreground">React, Next.js and Typescript</strong>.
+            Malik Haziq, a{" "}
+            <strong className="text-foreground">full stack engineer</strong>{" "}
+            with a strong focus on{" "}
+            <strong className="text-foreground">frontend</strong> and{" "}
+            <strong className="text-foreground">3 years</strong> of experience.
           </p>
           <p>
-            If you’re working on something interesting or need someone who can
-            take ownership and deliver, feel free to reach out at
+            Over the years, I&apos;ve worked on multiple products including{" "}
+            <strong className="text-foreground">
+              AI-powered web applications
+            </strong>{" "}
+            and data-heavy dashboards. I enjoy building in{" "}
+            <strong className="text-foreground">
+              React, Next.js and TypeScript
+            </strong>
+            , and I use AI to move faster while staying responsible for what
+            ships.
+          </p>
+          <p>
+            If you&apos;re working on something interesting or need someone who
+            can take ownership and deliver, feel free to reach out at{" "}
             <a
               href="mailto:malikhaziq153@gmail.com"
               className="font-medium text-foreground underline underline-offset-4 hover:text-primary transition-colors"
-            >{" "}
+            >
               malikhaziq153@gmail.com
             </a>{" "}
             or through any of my social channels.
